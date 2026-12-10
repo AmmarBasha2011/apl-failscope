@@ -3,7 +3,7 @@
  "package": "failscope",
  "version": "1.0.0",
  "title": "مكتبة failscope للغة APL",
- "description": "مكتبة failscope للغة APL. كلمات عربية للغة APL تلف حزمة failscope.",
+ "description": "تحليل أسباب فشل اختبارات pytest بأسماء عربية: معالجة السجلات وبصماتها.",
  "entry": "failscope_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
