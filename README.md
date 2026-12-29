@@ -1,3 +1,5 @@
+Last updated: 2026-12-09
+
 # مكتبة failscope للغة APL
 
 مكتبة failscope للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `failscope`.
